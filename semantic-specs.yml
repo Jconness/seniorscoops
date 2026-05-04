@@ -1,0 +1,6 @@
+# semantic-specs.yml
+spec_paths:
+  features/:
+    entry_point_base: src/features/
+    prompt: semantic-generic-spec-prompt
+    template: semantic-generic-spec-template
